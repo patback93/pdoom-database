@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-11-23: weekly movers sweep (Nov 16 – 23)
+- **Changed:** Paul Christiano "more like a 10% risk than a 1% risk over the next year" of AI takeover or disempowerment (Dwarkesh, Nov 16), up from 4% for the next year in September; "significantly more" if labs go full speed.
+- **New:** Sam Bankman-Fried "somewhere in the 25% range" (prison phone interview, Business Insider, Nov 19). Tao Lin (Anthropic) "maybe a 20% chance" AI removes humanity from the equation (Palisade video, via India Today, Nov 18). Rep.-elect Manny Rutinel "a 10 percent risk of wiping out human civilization" (NYT, Oct 20, via Vox). Craig Kaplan ~10%, down from ~20% (Doom Debates, Nov 17). Halil Babilli ~20% (X, Nov 18).
+- **Poll:** Bitkom (Germany, n=1,006): 49% fear a self-acting AI could wipe out humanity.
+- **Restated, no new row:** Liron Shapira 50%; Wesley Blomquist "far less than 1%".
+- **Checked and not added:** Dario Amodei's 2022 internal memo (20–30%, Washington Post, paywalled); davidad "70% to 8%" (video title only); Nate Soares ">50% within a decade" (October, paraphrased); a claimed Amodei "10%" at the Nasdaq bell (not in any primary coverage); Zvi "75% okay" (an acceptable bet, not an estimate).
+- Median of people's latest numbers: 10.0% (n=260).
+- 353 rows.
+
 ## 2026-11-16: weekly movers sweep (Nov 9 – 16)
 - **Changed:** Paul Christiano "something like a coin flip of an AI takeover" if AI is built "along the most rapid trajectory" (Hinton Lectures, Toronto, Nov 9; transcript and Ars Technica); conditional, with no unconditional number ("exceptionally high"). Emad Mostaque 50% → 20% (Moonshots #311, Nov 14; machine transcript, not marked verified).
 - **New:** Prakash Narayanan (AI in the AM) 0–5%, "literally zero" by 2050 (Doom Debates, Nov 10). Alex Nowrasteh (Cato Institute) ≈0 and Richard Brubaker 0 (X, Nov 12).

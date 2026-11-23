@@ -2,8 +2,8 @@
  "title": "The p(doom) database",
  "description": "Public, self-stated estimates of the probability that advanced AI causes human extinction or a comparable catastrophe. One row per statement, each with a source. Maintained at pdoomcoin.lol; contributions via GitHub.",
  "license": "CC-BY-4.0",
- "updated": "2026-11-16",
- "count": 346,
+ "updated": "2026-11-23",
+ "count": 353,
  "entries": [
   {
    "name": "Roman Yampolskiy",
@@ -845,7 +845,7 @@
    "tags": [
     "podcaster"
    ],
-   "note": "Restated Oct 2, 2026 (Doom Debates x Nonzero): \"My P(Doom) is like fifty percent by 2050.\" Restated Oct 27, 2026 (00:16:29): \"my actual P(Doom) is more like 50%\" (lironshapira.substack.com/p/zack-korman-cybersecurity-expert). Again Nov 3, 2026 (Steinhauser episode, 00:08:54): \"when you're fifty percent\". Again Nov 13, 2026: \"about 50/50\".",
+   "note": "Restated Oct 2, 2026 (Doom Debates x Nonzero): \"My P(Doom) is like fifty percent by 2050.\" Restated Oct 27, 2026 (00:16:29): \"my actual P(Doom) is more like 50%\" (lironshapira.substack.com/p/zack-korman-cybersecurity-expert). Again Nov 3, 2026 (Steinhauser episode, 00:08:54): \"when you're fifty percent\". Again Nov 13, 2026: \"about 50/50\". Again Nov 17, 2026 (Kaplan episode): \"We put it at fifty percent versus ten percent\".",
    "id": 38
   },
   {
@@ -6801,7 +6801,7 @@
     "x-net-2026-10"
    ],
    "id": 309,
-   "note": null
+   "note": "Restated Nov 21, 2026: \"far less than 1%\"."
   },
   {
    "org": null,
@@ -7641,6 +7641,166 @@
    ],
    "note": "Moonshots #311, ~43:56, asked \"So what is your PDOOM?\". Quote from our machine transcript of the audio; not yet checked by ear.",
    "id": 346
+  },
+  {
+   "name": "Halil Babilli",
+   "role": "Enterprise AI implementation and advisory; working in AI/ML since 2015",
+   "org": null,
+   "stake": "ai-industry",
+   "low": 20,
+   "high": 20,
+   "label": "~20%",
+   "scope": "p(doom)",
+   "horizon": null,
+   "quote": "My P-doom is pretty low, probably around 20%.\n\nBut I am 90% sure that the next 10 years will be very, very painful.",
+   "source_url": "https://x.com/halilbabilli/status/2122893863631421807",
+   "source_type": "x",
+   "date": "2026-11-18",
+   "verified": true,
+   "tags": [
+    "builder",
+    "x-net-2026-11"
+   ],
+   "note": "Calls 20% \"pretty low\".",
+   "id": 347
+  },
+  {
+   "name": "Sam Bankman-Fried",
+   "role": "Founder, FTX; early investor in Anthropic (serving a prison sentence for fraud)",
+   "org": null,
+   "stake": "investor",
+   "low": 10,
+   "high": 50,
+   "label": "~25% (\"less than 50%, more than 10%\")",
+   "scope": "AI destroys humanity",
+   "horizon": null,
+   "quote": "I would say, like, less than 50%, more than 10%. … You know, somewhere in the 25% range.",
+   "source_url": "https://www.businessinsider.com/sam-bankman-fried-eli-goldfine-ai-25-chance-destroying-humanity-2026-11",
+   "source_type": "interview",
+   "date": "2026-11-19",
+   "verified": true,
+   "tags": [
+    "investor",
+    "movers-2026-11-23"
+   ],
+   "note": "Phone interview from federal prison with Eli Goldfine (Supercycle podcast); Business Insider heard the recording. Interview date not given; dated by publication.",
+   "id": 348
+  },
+  {
+   "name": "Tao Lin",
+   "role": "Researcher, Anthropic",
+   "org": null,
+   "stake": "lab",
+   "low": 20,
+   "high": 20,
+   "label": "~20%",
+   "scope": "AI eventually \"completely remove[s] humanity from the equation\" (not necessarily extinction)",
+   "horizon": null,
+   "quote": "There is maybe a 20% chance or something that eventually AI would completely remove humanity from the equation",
+   "source_url": "https://www.indiatoday.in/technology/news/story/anthropic-researcher-warns-superhuman-ai-is-13-years-away-humans-will-become-permanently-unemployable-3041310-2026-11-18",
+   "source_type": "video",
+   "date": "2026-11-18",
+   "verified": true,
+   "tags": [
+    "researcher",
+    "lab",
+    "movers-2026-11-23"
+   ],
+   "note": "Palisade Research video interview (youtube.com/watch?v=OPZCQk8jF-I), as quoted by India Today. Says direct extinction is not particularly likely and puts AI takeover below 50%. Video not yet watched.",
+   "id": 349
+  },
+  {
+   "name": "Manny Rutinel",
+   "role": "US Representative-elect (Colorado, 8th district)",
+   "org": null,
+   "stake": "government",
+   "low": 10,
+   "high": 10,
+   "label": "10%",
+   "scope": "AI wipes out human civilization",
+   "horizon": null,
+   "quote": "This technology has a 10 percent risk of wiping out human civilization. I don't want human civilization to come to an end.",
+   "source_url": "https://www.vox.com/future-perfect/509829/data-centers-ai-midterm-election-congress",
+   "source_type": "interview",
+   "date": "2026-10-20",
+   "verified": true,
+   "tags": [
+    "politician",
+    "government",
+    "movers-2026-11-23"
+   ],
+   "note": "Said to The New York Times (Oct 20, nytimes.com/2026/10/20/us/politics/colorado-elections-ai.html), quoted by Vox (Nov 7).",
+   "id": 350
+  },
+  {
+   "name": "German adults (Bitkom, November 2026, n=1,006)",
+   "role": "Bitkom",
+   "org": null,
+   "stake": null,
+   "low": 49,
+   "high": 49,
+   "label": "49% fear it",
+   "scope": "share who fear a self-acting AI could wipe out humanity",
+   "horizon": null,
+   "quote": "49 Prozent befürchten, dass eine selbstständig handelnde KI die Menschheit auslöschen könnte.",
+   "source_url": "https://www.channelpartner.de/article/4246835/jeder-zweite-befurchtet-ausloschung-der-menschheit-durch-ki.html",
+   "source_type": "poll",
+   "date": "2026-11-12",
+   "verified": true,
+   "tags": [
+    "survey",
+    "poll",
+    "public",
+    "non-english"
+   ],
+   "note": "Representative poll of people 16+. 61% among those 65+, 34% among 16–29. A share of respondents, not a probability. Translation: \"49 percent fear that a self-acting AI could wipe out humanity.\"",
+   "id": 351
+  },
+  {
+   "name": "Paul Christiano",
+   "role": "Board member, OpenAI Foundation; founder, Alignment Research Center",
+   "org": null,
+   "stake": "ex-lab",
+   "low": 10,
+   "high": 10,
+   "label": "~10% (next year)",
+   "scope": "AI takes over or disempowers humanity",
+   "horizon": "within the next year",
+   "quote": "I would say we are looking more like a 10% risk than a 1% risk over the next year. I think if you said AI developers will move full speed ahead without taking precautions that would significantly slow them down, you're looking at significantly more than a 10% risk.",
+   "source_url": "https://www.dwarkesh.com/p/paul-christiano-2",
+   "source_type": "podcast",
+   "date": "2026-11-16",
+   "verified": true,
+   "tags": [
+    "researcher",
+    "safety",
+    "ex-lab",
+    "movers-2026-11-23"
+   ],
+   "note": "Dwarkesh Podcast. Up from 4% over the next year (Sept 2026). Closing the same episode: \"Each of them is a 50% chance, and bam, we're at like a 75% chance things are okay\" (about 25% not okay, overall).",
+   "id": 352
+  },
+  {
+   "name": "Craig Kaplan",
+   "role": "Founder, superintelligence.com and PredictWallStreet",
+   "org": null,
+   "stake": "ai-industry",
+   "low": 10,
+   "high": 10,
+   "label": "~10%",
+   "scope": "p(doom)",
+   "horizon": null,
+   "quote": "Back in 2020 when I started this, we were probably around twenty percent… now my estimate has dropped. I'm sitting around ten percent, and the reason for that is so many other people are talking about it.",
+   "source_url": "https://lironshapira.substack.com/p/craig-kaplan-debate",
+   "source_type": "podcast",
+   "date": "2026-11-17",
+   "verified": true,
+   "tags": [
+    "doom-debates",
+    "movers-2026-11-23"
+   ],
+   "note": "Doom Debates, 00:06:43. Down from about 20% in 2020.",
+   "id": 353
   }
  ],
  "declined": [
