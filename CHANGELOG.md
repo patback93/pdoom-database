@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-11-30: weekly movers sweep (Nov 23 – 30)
+- **Changed:** Nate Soares "a 90% plus chance that this kills everybody" if we don't change course (The Diary of a CEO, Nov 30; machine transcript, not marked verified), from ≥95%. Nikola Jurkovic (METR) "similar to that of a coin toss" that humanity is destroyed or disempowered before the end of 2030 absent a deliberate slowdown (his X Article, Nov 26), from >50%. Roman Yampolskiy "a 99.9% probability of extinction" (Business Insider, Nov 27), from 99.999999%. davidad "doom, I'll say 7%" (podcast, Nov 18; machine transcript), up from <5%.
+- **New row from an old statement:** Dario Amodei's internal memo (Oct 20, 2022): "a 20 to 30 percent chance that AGI will lead to the destruction or permanent stunting of humanity" on the current trajectory. Read to him under oath on Jan 8, 2026; he confirmed it "on the current trajectory … the way that companies other than us are currently behaving" (court filing, Doc 827-6; reported by the Washington Post, Nov 22).
+- **New:** Ramez Naam "indistinguishable from zero" (X, Nov 24). Kiaran Ritchie "basically zero" (X, Nov 25). Adam Dorr "very close to 0" (X, Nov 28).
+- **Declined (new):** Steven Pinker, replying to Scott Alexander's open letter: estimates without deadlines or conditions "are not forecasts but moods with decimal points" (Quillette, Nov 23).
+- **Checked and not added:** Business Insider's paraphrases of Adam Gleave (15%), Zvi Mowshowitz (~70%) and David Krueger (>50%), which have no quotation marks; Ege Erdil ~35% conditional on fast takeoff, of a "bad" outcome, not extinction (Dwarkesh, Nov 27); Jurkovic's "5-20%" for end of 2027 (includes disruption short of doom; kept as a note); Liz Lovelace 1–50% (below the pseudonym floor).
+- Median of people's latest numbers: 10.0% (n=263).
+- 361 rows, 32 declined.
+
 ## 2026-11-23: weekly movers sweep (Nov 16 – 23)
 - **Changed:** Paul Christiano "more like a 10% risk than a 1% risk over the next year" of AI takeover or disempowerment (Dwarkesh, Nov 16), up from 4% for the next year in September; "significantly more" if labs go full speed.
 - **New:** Sam Bankman-Fried "somewhere in the 25% range" (prison phone interview, Business Insider, Nov 19). Tao Lin (Anthropic) "maybe a 20% chance" AI removes humanity from the equation (Palisade video, via India Today, Nov 18). Rep.-elect Manny Rutinel "a 10 percent risk of wiping out human civilization" (NYT, Oct 20, via Vox). Craig Kaplan ~10%, down from ~20% (Doom Debates, Nov 17). Halil Babilli ~20% (X, Nov 18).
