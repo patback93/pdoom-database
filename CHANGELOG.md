@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-07: weekly movers sweep (Nov 30 – Dec 7)
+- **Changed:** Daniel Kokotajlo, misaligned AI takeover: "higher than seventy percent on our current trajectory", and "like ten percent" if the world follows the AI Futures Project's Plan A, down from 15% (Lex Fridman #506, Dec 1; Lex's published transcript).
+- **New:** Rob Bensinger (MIRI) "significantly higher than 75%" (X, Dec 2). Lesaun Harvey "very near 0" (X, Dec 2).
+- **Restated, no new row:** Liron Shapira ~50% by 2050 (Doom Debates, Dec 2); Mike Israetel "very close to zero" (X, Dec 4); Neel Nanda ≥10% and Geoffrey Irving ~50% (press pickup of their Palisade interviews).
+- **Checked and not added:** a Japanese panel on Rakumachi (Dec 3) where Takahiro Anno, Satoshi Nakajima, Takuya Matsuda and Akira Hayashi each give a number (video only, behind a bot check; the write-ups rely on auto-captions); Jaan Tallinn on the BBC, "If there isn't action, I expect human extinction in the next few years" (conditional, no number, and the page couldn't be re-read); "Sophie", "Jess" and "Ori" on Doom Debates (first names only); avturchin 20–30% (X; real name not on the profile); a Fox News segment titled "the 1-in-10 chance AI ends humanity" (speaker not identified).
+- Median of people's latest numbers: 10.0% (n=265).
+- 365 rows, 32 declined.
+
 ## 2026-11-30: weekly movers sweep (Nov 23 – 30)
 - **Changed:** Nate Soares "a 90% plus chance that this kills everybody" if we don't change course (The Diary of a CEO, Nov 30; machine transcript, not marked verified), from ≥95%. Nikola Jurkovic (METR) "similar to that of a coin toss" that humanity is destroyed or disempowered before the end of 2030 absent a deliberate slowdown (his X Article, Nov 26), from >50%. Roman Yampolskiy "a 99.9% probability of extinction" (Business Insider, Nov 27), from 99.999999%. davidad "doom, I'll say 7%" (podcast, Nov 18; machine transcript), up from <5%.
 - **New row from an old statement:** Dario Amodei's internal memo (Oct 20, 2022): "a 20 to 30 percent chance that AGI will lead to the destruction or permanent stunting of humanity" on the current trajectory. Read to him under oath on Jan 8, 2026; he confirmed it "on the current trajectory … the way that companies other than us are currently behaving" (court filing, Doc 827-6; reported by the Washington Post, Nov 22).

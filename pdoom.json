@@ -2,8 +2,8 @@
  "title": "The p(doom) database",
  "description": "Public, self-stated estimates of the probability that advanced AI causes human extinction or a comparable catastrophe. One row per statement, each with a source. Maintained at pdoomcoin.lol; contributions via GitHub.",
  "license": "CC-BY-4.0",
- "updated": "2026-11-30",
- "count": 361,
+ "updated": "2026-12-07",
+ "count": 365,
  "entries": [
   {
    "name": "Roman Yampolskiy",
@@ -845,7 +845,7 @@
    "tags": [
     "podcaster"
    ],
-   "note": "Restated Oct 2, 2026 (Doom Debates x Nonzero): \"My P(Doom) is like fifty percent by 2050.\" Restated Oct 27, 2026 (00:16:29): \"my actual P(Doom) is more like 50%\" (lironshapira.substack.com/p/zack-korman-cybersecurity-expert). Again Nov 3, 2026 (Steinhauser episode, 00:08:54): \"when you're fifty percent\". Again Nov 13, 2026: \"about 50/50\". Again Nov 17, 2026 (Kaplan episode): \"We put it at fifty percent versus ten percent\".",
+   "note": "Restated Oct 2, 2026 (Doom Debates x Nonzero): \"My P(Doom) is like fifty percent by 2050.\" Restated Oct 27, 2026 (00:16:29): \"my actual P(Doom) is more like 50%\" (lironshapira.substack.com/p/zack-korman-cybersecurity-expert). Again Nov 3, 2026 (Steinhauser episode, 00:08:54): \"when you're fifty percent\". Again Nov 13, 2026: \"about 50/50\". Again Nov 17, 2026 (Kaplan episode): \"We put it at fifty percent versus ten percent\". Restated Dec 2, 2026 (Doom Debates, \"Having kids when p(doom) is high\"): \"I'm roughly 50% that I think humanity's on track to be extincted before 2050 by uncontrollable AI.\"",
    "id": 38
   },
   {
@@ -3067,7 +3067,7 @@
     "other",
     "doom-debates"
    ],
-   "note": "No exact figure; \"zeros repeating and then one somewhere down.\" Restated Nov 11, 2026 after debating Roman Yampolskiy on Beyond Tomorrow: \"my p(doom) ≈ 0%\" (x.com/misraetel/status/2120576097737994563).",
+   "note": "No exact figure; \"zeros repeating and then one somewhere down.\" Restated Nov 11, 2026 after debating Roman Yampolskiy on Beyond Tomorrow: \"my p(doom) ≈ 0%\" (x.com/misraetel/status/2120576097737994563). Restated Dec 4, 2026 (X): \"my p(doom) isn't zero. It's very close to zero.\" (x.com/misraetel/status/2128942343143493847)",
    "id": 139
   },
   {
@@ -7984,6 +7984,98 @@
    ],
    "note": "Episode titled \"Why My AI P(doom) Dropped From 70% to 8%\". Defines doom as \"the probability that every human is killed by AI\"; also says \"five to 8% PDoom\". At 09:28 and 13:01. Machine transcript.",
    "id": 361
+  },
+  {
+   "name": "Daniel Kokotajlo",
+   "role": "Executive director, AI Futures Project",
+   "org": null,
+   "stake": "ex-lab",
+   "low": 10,
+   "high": 10,
+   "label": "~10% (if Plan A)",
+   "scope": "misaligned AI takeover",
+   "horizon": "if the world follows the AI Futures Project's Plan A",
+   "quote": "Like ten percent. … I would say ten percent if you do all the things that we described.",
+   "source_url": "https://lexfridman.com/daniel-kokotajlo-transcript",
+   "source_type": "podcast",
+   "date": "2026-12-01",
+   "verified": true,
+   "tags": [
+    "researcher",
+    "forecaster",
+    "ex-lab",
+    "movers-2026-12-07"
+   ],
+   "note": "Lex Fridman Podcast #506, at 02:18:48 and 02:19:35 (Lex's published transcript). Down from 15% if Plan A (Aug 2026).",
+   "id": 362
+  },
+  {
+   "name": "Daniel Kokotajlo",
+   "role": "Executive director, AI Futures Project",
+   "org": null,
+   "stake": "ex-lab",
+   "low": 70,
+   "high": 100,
+   "label": ">70%",
+   "scope": "misaligned AI takeover",
+   "horizon": "on our current trajectory (racing)",
+   "quote": "I think what I would say is it's higher than seventy percent on our current trajectory. … Higher than seventy percent.",
+   "source_url": "https://lexfridman.com/daniel-kokotajlo-transcript",
+   "source_type": "podcast",
+   "date": "2026-12-01",
+   "verified": true,
+   "tags": [
+    "researcher",
+    "forecaster",
+    "ex-lab",
+    "movers-2026-12-07"
+   ],
+   "note": "Lex Fridman Podcast #506, at 02:18:27 (Lex's published transcript). Asked whether he was still at seventy percent: \"Something like that. I haven't tried to, like, recalculate my numbers recently.\"",
+   "id": 363
+  },
+  {
+   "name": "Rob Bensinger",
+   "role": "MIRI",
+   "org": null,
+   "stake": "safety-org",
+   "low": 75,
+   "high": 100,
+   "label": ">75% (\"significantly higher than 75%\")",
+   "scope": "p(doom)",
+   "horizon": null,
+   "quote": "My p(doom) is significantly higher than 75%, but I think there's an extremely real chance that we make it through this.",
+   "source_url": "https://x.com/robbensinger/status/2127977803148857730",
+   "source_type": "x",
+   "date": "2026-12-02",
+   "verified": true,
+   "tags": [
+    "safety",
+    "x-net-2026-12",
+    "movers-2026-12-07"
+   ],
+   "note": null,
+   "id": 364
+  },
+  {
+   "name": "Lesaun Harvey",
+   "role": null,
+   "org": null,
+   "stake": null,
+   "low": 0,
+   "high": 0,
+   "label": "≈0% (\"very near 0\")",
+   "scope": "p(doom)",
+   "horizon": null,
+   "quote": "My p(doom) which is very near 0 has not very much changed since 2021",
+   "source_url": "https://x.com/LesaunH/status/2127947977633497500",
+   "source_type": "x",
+   "date": "2026-12-02",
+   "verified": true,
+   "tags": [
+    "x-net-2026-12"
+   ],
+   "note": "Bio: \"Seeking a future with life flourishing throughout the cosmos and biologically immortal (post)humans.\"",
+   "id": 365
   }
  ],
  "declined": [
