@@ -2,8 +2,8 @@
  "title": "The p(doom) database",
  "description": "Public, self-stated estimates of the probability that advanced AI causes human extinction or a comparable catastrophe. One row per statement, each with a source. Maintained at pdoomcoin.lol; contributions via GitHub.",
  "license": "CC-BY-4.0",
- "updated": "2026-12-07",
- "count": 365,
+ "updated": "2026-12-14",
+ "count": 371,
  "entries": [
   {
    "name": "Roman Yampolskiy",
@@ -845,7 +845,7 @@
    "tags": [
     "podcaster"
    ],
-   "note": "Restated Oct 2, 2026 (Doom Debates x Nonzero): \"My P(Doom) is like fifty percent by 2050.\" Restated Oct 27, 2026 (00:16:29): \"my actual P(Doom) is more like 50%\" (lironshapira.substack.com/p/zack-korman-cybersecurity-expert). Again Nov 3, 2026 (Steinhauser episode, 00:08:54): \"when you're fifty percent\". Again Nov 13, 2026: \"about 50/50\". Again Nov 17, 2026 (Kaplan episode): \"We put it at fifty percent versus ten percent\". Restated Dec 2, 2026 (Doom Debates, \"Having kids when p(doom) is high\"): \"I'm roughly 50% that I think humanity's on track to be extincted before 2050 by uncontrollable AI.\"",
+   "note": "Restated Oct 2, 2026 (Doom Debates x Nonzero): \"My P(Doom) is like fifty percent by 2050.\" Restated Oct 27, 2026 (00:16:29): \"my actual P(Doom) is more like 50%\" (lironshapira.substack.com/p/zack-korman-cybersecurity-expert). Again Nov 3, 2026 (Steinhauser episode, 00:08:54): \"when you're fifty percent\". Again Nov 13, 2026: \"about 50/50\". Again Nov 17, 2026 (Kaplan episode): \"We put it at fifty percent versus ten percent\". Restated Dec 2, 2026 (Doom Debates, \"Having kids when p(doom) is high\"): \"I'm roughly 50% that I think humanity's on track to be extincted before 2050 by uncontrollable AI.\" Restated Dec 8, 2026 (Doom Debates with Daniel Reeves, 00:23:50): \"I tend to be on 50, and I'm starting to lean higher these days … But I'll call it an even 50.\"",
    "id": 38
   },
   {
@@ -7639,7 +7639,7 @@
     "founder",
     "movers-2026-11-16"
    ],
-   "note": "Moonshots #311, ~43:56, asked \"So what is your PDOOM?\". Quote from our machine transcript of the audio; not yet checked by ear.",
+   "note": "Moonshots #311, ~43:56, asked \"So what is your PDOOM?\". Quote from our machine transcript of the audio; not yet checked by ear. Restated Dec 10, 2026 (Beyond Tomorrow, machine transcript): \"I think it's dropped, I think it's about 20%.\" … \"20% is still Russian roulette odds.\"",
    "id": 346
   },
   {
@@ -8076,6 +8076,145 @@
    ],
    "note": "Bio: \"Seeking a future with life flourishing throughout the cosmos and biologically immortal (post)humans.\"",
    "id": 365
+  },
+  {
+   "name": "Dario Amodei",
+   "role": "CEO, Anthropic",
+   "org": null,
+   "stake": "lab",
+   "low": 0,
+   "high": 10,
+   "label": "<10% (\"much lower than\" 10%)",
+   "scope": "AI kills all humans",
+   "horizon": "in the next decade",
+   "quote": "No. My view is the chance is much lower than that. And, two, I don't think probabilities are the right way to think about this, right.",
+   "source_url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+   "source_type": "tv",
+   "date": "2026-12-13",
+   "verified": true,
+   "tags": [
+    "lab",
+    "ceo",
+    "movers-2026-12-14"
+   ],
+   "note": "60 Minutes (CBS), interviewed by Ross Douthat, who asked: \"Do you think there's a 10% chance that AI kills all humans in the next decade?\" CBS's published transcript. He went on: \"If I said, 'It's 1% or it's 0.1%,' like, would that make you feel?\" (a rhetorical example, not his estimate). Narrower scope than his 20–30% (2022 memo) and 25% (\"really, really badly\") rows.",
+   "id": 366
+  },
+  {
+   "name": "akira (林央, Hayashi Akira)",
+   "role": "Chief Alignment Officer / principal researcher, AGI Hub (Japan); University of Tokyo undergraduate",
+   "org": null,
+   "stake": "safety-org",
+   "low": 70,
+   "high": 80,
+   "label": "~70–80% (20–30% survival)",
+   "scope": "humanity does not survive (overall, all things considered)",
+   "horizon": null,
+   "quote": "総合的には20％から30％ぐらいの生存率を今期待している感じです。…20％から30％ぐらいが今は僕の中央的なもので、これは9月以降そんなに変わってないです。",
+   "source_url": "https://note.com/agi_hub/n/n79575ad861a3",
+   "source_type": "article",
+   "date": "2026-12-07",
+   "verified": true,
+   "tags": [
+    "advocate",
+    "researcher",
+    "safety",
+    "non-english",
+    "movers-2026-12-14"
+   ],
+   "note": "Translation: \"Overall, I currently expect a survival rate of about 20% to 30%. … 20–30% is my central estimate now, and it hasn't changed much since September.\" AGI Hub's annotated transcript of a talk with lawyer Hitofumi Yanai (recorded Nov 17, video Dec 2, transcript Dec 7). Stated as survival; the row records 100 minus it. His Sept row says ~90% overall.",
+   "id": 367
+  },
+  {
+   "name": "Diego Caleiro",
+   "role": "Philosopher and evolutionary anthropologist",
+   "org": null,
+   "stake": "independent",
+   "low": 65,
+   "high": 65,
+   "label": "65%",
+   "scope": "AI will literally kill us all",
+   "horizon": null,
+   "quote": "one of the several hundreds of thousands of people who think AI will literally kill us all (I do 65%)",
+   "source_url": "https://x.com/diegocaleiro/status/2130946636964913614",
+   "source_type": "x",
+   "date": "2026-12-10",
+   "verified": true,
+   "tags": [
+    "writer",
+    "x-net-2026-12"
+   ],
+   "note": null,
+   "id": 368
+  },
+  {
+   "name": "Dan Ushman",
+   "role": "Founder and CEO, TrendSpider",
+   "org": null,
+   "stake": "investor",
+   "low": 0,
+   "high": 0,
+   "label": "0%",
+   "scope": "p(doom)",
+   "horizon": null,
+   "quote": "My p(doom) is zero. Yes. Zero. Not 0.01. Not 0.000001 repeating. Literally zero.",
+   "source_url": "https://x.com/danushman/status/2131160432266145999",
+   "source_type": "x",
+   "date": "2026-12-10",
+   "verified": true,
+   "tags": [
+    "founder",
+    "e/acc",
+    "x-net-2026-12"
+   ],
+   "note": null,
+   "id": 369
+  },
+  {
+   "name": "Daniel Reeves",
+   "role": "Co-founder, Beeminder; writes AGI Friday",
+   "org": null,
+   "stake": null,
+   "low": 15,
+   "high": 15,
+   "label": "15%",
+   "scope": "AI doom",
+   "horizon": "by 2050",
+   "quote": "I guess at the moment, this is pulling a number out of my butt, but I'm gonna say 15% right now.",
+   "source_url": "https://lironshapira.substack.com/p/daniel-reeves-moving-the-agi-goalposts",
+   "source_type": "podcast",
+   "date": "2026-12-08",
+   "verified": true,
+   "tags": [
+    "founder",
+    "writer",
+    "movers-2026-12-14"
+   ],
+   "note": "Doom Debates, at 00:23:40 (published transcript). Conditional (00:22:10): \"if we were to continue business as usual, racing for recursive self-improvement as fast as possible, then Well, okay, I, I'll say twenty-five percent as my number.\" Later: \"even my unconditional [p(doom)] of fifteen percent is terrifyingly high.\"",
+   "id": 370
+  },
+  {
+   "name": "Peter McCluskey",
+   "role": "Investor; writes the Bayesian Investor blog",
+   "org": null,
+   "stake": "investor",
+   "low": 11,
+   "high": 14,
+   "label": "low teens",
+   "scope": "p(doom)",
+   "horizon": null,
+   "quote": "Yet my p(doom) has only crept up a little, into the low teens.",
+   "source_url": "https://bayesianinvestor.com/blog/index.php/2026/12/11/a-somewhat-optimistic-outlook-on-ai/",
+   "source_type": "blog",
+   "date": "2026-12-11",
+   "verified": true,
+   "tags": [
+    "investor",
+    "writer",
+    "movers-2026-12-14"
+   ],
+   "note": "\"A Somewhat Optimistic Outlook on AI\", crossposted to LessWrong Dec 12 (lesswrong.com/posts/2SnqGyvJdbsEt87DD).",
+   "id": 371
   }
  ],
  "declined": [

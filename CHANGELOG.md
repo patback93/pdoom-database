@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-14: weekly movers sweep (Dec 7 – 14)
+- **Changed:** Dario Amodei, asked on 60 Minutes whether there is a 10% chance AI kills all humans in the next decade: "No. My view is the chance is much lower than that. And, two, I don't think probabilities are the right way to think about this" (CBS transcript, Dec 13). Recorded as <10%, with the decade horizon and "kills all humans" scope; narrower than his 20–30% (2022 memo) and 25% rows. akira (AGI Hub) ~90% → ~70–80% ("20% to 30%" survival; his own transcript, Dec 7). Diego Caleiro 69% → 65% (X, Dec 10).
+- **New:** Daniel Reeves (Beeminder) 15% by 2050, 25% if racing continues (Doom Debates, Dec 8). Peter McCluskey "low teens" (Bayesian Investor / LessWrong, Dec 11). Dan Ushman (TrendSpider) "Literally zero" (X, Dec 10).
+- **Restated, no new row:** Liron Shapira "an even 50" (Dec 8); Emad Mostaque "about 20%" (Beyond Tomorrow, Dec 10; machine transcript).
+- **Checked and not added:** a 65% shared from a p(doom) quiz site (a quiz result, not a stated estimate); FutureSearch's 1% for extinction by 2031 (an AI forecaster's output, for Steven Pinker); Mike Winer 22% (paraphrase of a paywalled NYT Magazine piece, Nov 22); Jaan Tallinn "playing Russian roulette" (FT, no number); Vie McCoy "p(zoo) rather than p(doom)" (no number); the Rakumachi panel numbers for Takahiro Anno, Takuya Matsuda and Satoshi Nakajima (still video only).
+- Median of people's latest numbers: 10.0% (n=268).
+- 371 rows, 32 declined.
+
 ## 2026-12-07: weekly movers sweep (Nov 30 – Dec 7)
 - **Changed:** Daniel Kokotajlo, misaligned AI takeover: "higher than seventy percent on our current trajectory", and "like ten percent" if the world follows the AI Futures Project's Plan A, down from 15% (Lex Fridman #506, Dec 1; Lex's published transcript).
 - **New:** Rob Bensinger (MIRI) "significantly higher than 75%" (X, Dec 2). Lesaun Harvey "very near 0" (X, Dec 2).
