@@ -2,8 +2,8 @@
  "title": "The p(doom) database",
  "description": "Public, self-stated estimates of the probability that advanced AI causes human extinction or a comparable catastrophe. One row per statement, each with a source. Maintained at pdoomcoin.lol; contributions via GitHub.",
  "license": "CC-BY-4.0",
- "updated": "2026-12-14",
- "count": 371,
+ "updated": "2026-12-20",
+ "count": 375,
  "entries": [
   {
    "name": "Roman Yampolskiy",
@@ -4483,7 +4483,7 @@
     "researcher",
     "x-net-2026-09"
    ],
-   "note": "Said >50% three times that day; long timelines, not current architectures.",
+   "note": "Said >50% three times that day; long timelines, not current architectures. Restated Dec 14, 2026 (X): \"my p(doom) is like over 50%\" (x.com/minhnguyen/status/2132313414383079771).",
    "id": 201
   },
   {
@@ -7325,7 +7325,7 @@
     "x-watch",
     "x-net-2026-10"
    ],
-   "note": "Unconditional. His Oct 18 \"95%+\" was \"on the current path\"; this is back in his 35–40% range.",
+   "note": "Unconditional. His Oct 18 \"95%+\" was \"on the current path\"; this is back in his 35–40% range. Restated Dec 16, 2026 (X): \"my P(Doom) is like 35%\" (x.com/RokoMijic/status/2133044837691912530).",
    "id": 332
   },
   {
@@ -8215,6 +8215,93 @@
    ],
    "note": "\"A Somewhat Optimistic Outlook on AI\", crossposted to LessWrong Dec 12 (lesswrong.com/posts/2SnqGyvJdbsEt87DD).",
    "id": 371
+  },
+  {
+   "name": "Eric S. Raymond",
+   "role": "Programmer and author (The Cathedral and the Bazaar); open-source advocate",
+   "org": null,
+   "stake": null,
+   "low": 0.005,
+   "high": 0.1,
+   "label": "0.005–0.1% (implied: 5–10% is \"two orders of magnitude too high, probably three\")",
+   "scope": "p(doom)",
+   "horizon": null,
+   "quote": "the 5%-10% estimate of p(doom) is at least two orders of magnitude too high, probably three orders.",
+   "source_url": "https://x.com/esrtweet/status/2134007756226990125",
+   "source_type": "x",
+   "date": "2026-12-18",
+   "verified": true,
+   "tags": [
+    "writer",
+    "x-net-2026-12"
+   ],
+   "note": "No number stated directly; the range applies his own correction to the 5–10% he cites.",
+   "id": 372
+  },
+  {
+   "name": "Reggie James",
+   "role": "Creative director, General Catalyst",
+   "org": null,
+   "stake": "investor",
+   "low": 0,
+   "high": 0,
+   "label": "0%",
+   "scope": "p(doom)",
+   "horizon": null,
+   "quote": "My p(doom) is 0% Because nothing can front run Christ's return",
+   "source_url": "https://x.com/HipCityReg/status/2133387196476653597",
+   "source_type": "x",
+   "date": "2026-12-17",
+   "verified": true,
+   "tags": [
+    "investor",
+    "x-net-2026-12"
+   ],
+   "note": "Same post: \"My p(this really sucks) is like 50%.\"",
+   "id": 373
+  },
+  {
+   "name": "Jepson Taylor",
+   "role": "CEO and founder, VEOX",
+   "org": null,
+   "stake": null,
+   "low": 0,
+   "high": 0,
+   "label": "~0%",
+   "scope": "p(doom)",
+   "horizon": "as long as humans air-gap critical systems (nukes, wet labs) and harden attack surfaces",
+   "quote": "I think my p(doom) dropped to ~0 this week. As long as humans work to air gap the right systems (e.g. nukes, wet labs, etc..)",
+   "source_url": "https://x.com/bentaylordata/status/2132586782537765017",
+   "source_type": "x",
+   "date": "2026-12-14",
+   "verified": true,
+   "tags": [
+    "founder",
+    "x-net-2026-12"
+   ],
+   "note": null,
+   "id": 374
+  },
+  {
+   "name": "Linus Mixson",
+   "role": null,
+   "org": null,
+   "stake": null,
+   "low": 0,
+   "high": 0,
+   "label": "0%",
+   "scope": "p(doom)",
+   "horizon": null,
+   "quote": "My p(doom) remains zero.",
+   "source_url": "https://x.com/LinusMixson/status/2132427796589039891",
+   "source_type": "x",
+   "date": "2026-12-14",
+   "verified": true,
+   "tags": [
+    "x-net-2026-12"
+   ],
+   "note": null,
+   "id": 375
   }
  ],
  "declined": [

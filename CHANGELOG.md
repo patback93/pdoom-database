@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-20: Grok Bot dailies (Dec 14 – 19)
+- **New:** Eric S. Raymond, 0.005–0.1% implied ("the 5%-10% estimate of p(doom) is at least two orders of magnitude too high, probably three"). Reggie James (General Catalyst) 0%. Jepson Taylor (VEOX) ~0%, as long as critical systems are air-gapped. Linus Mixson 0%. All X, Dec 14–18.
+- **Restated, no new row:** Roko Mijic "like 35%"; Minh Nhat Nguyen "like over 50%".
+- **Checked and not added:** Frank Taeger "between 0.001 and lower" (unit unclear); quiz-result share cards; Angelica Oung and Josh Jacobson (no number).
+- 375 rows, 32 declined.
+
 ## 2026-12-14: weekly movers sweep (Dec 7 – 14)
 - **Changed:** Dario Amodei, asked on 60 Minutes whether there is a 10% chance AI kills all humans in the next decade: "No. My view is the chance is much lower than that. And, two, I don't think probabilities are the right way to think about this" (CBS transcript, Dec 13). Recorded as <10%, with the decade horizon and "kills all humans" scope; narrower than his 20–30% (2022 memo) and 25% rows. akira (AGI Hub) ~90% → ~70–80% ("20% to 30%" survival; his own transcript, Dec 7). Diego Caleiro 69% → 65% (X, Dec 10).
 - **New:** Daniel Reeves (Beeminder) 15% by 2050, 25% if racing continues (Doom Debates, Dec 8). Peter McCluskey "low teens" (Bayesian Investor / LessWrong, Dec 11). Dan Ushman (TrendSpider) "Literally zero" (X, Dec 10).
