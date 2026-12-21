@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-21: weekly movers sweep (Dec 14 – 21)
+- **Changed:** Tomas Pueyo ~10% → "about 11%" that AI takes over and neutralizes humans ("Live by the Singularity", Dec 15).
+- **Poll:** Economist/YouGov (US, n≈1,600, via Axios, Dec 16): 12% say AI taking over the world is "definitely going to happen and it'll happen soon"; 52% are seriously concerned and want regulation; 9% call it a silly idea.
+- **Restated, no new row:** Geoffrey Irving "a coin flip whether or not we keep control", in a sworn declaration in Rhode Island v. OpenAI (Dec 16).
+- **Checked and not added:** Jack Clark (Anthropic) on Sky News, asked if AI could make humans extinct in the next two years: "No. I think that human beings are incredibly resilient"; on the longer term, "I don't know?" (no number; X post not re-read). Neel Nanda's resignation op-ed and David Krueger's op-ed (Guardian, not readable from here). Rob Wiblin, "I don't think that would be terribly surprising" (no number). The FT's "Year in a word: P(doom)" and The Logic's Canada piece (paywalled).
+- Median of people's latest numbers: 10.0% (n=272).
+- 377 rows, 32 declined.
+
 ## 2026-12-20: Grok Bot dailies (Dec 14 – 19)
 - **New:** Eric S. Raymond, 0.005–0.1% implied ("the 5%-10% estimate of p(doom) is at least two orders of magnitude too high, probably three"). Reggie James (General Catalyst) 0%. Jepson Taylor (VEOX) ~0%, as long as critical systems are air-gapped. Linus Mixson 0%. All X, Dec 14–18.
 - **Restated, no new row:** Roko Mijic "like 35%"; Minh Nhat Nguyen "like over 50%".

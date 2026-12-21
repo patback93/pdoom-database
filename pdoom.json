@@ -2,8 +2,8 @@
  "title": "The p(doom) database",
  "description": "Public, self-stated estimates of the probability that advanced AI causes human extinction or a comparable catastrophe. One row per statement, each with a source. Maintained at pdoomcoin.lol; contributions via GitHub.",
  "license": "CC-BY-4.0",
- "updated": "2026-12-20",
- "count": 375,
+ "updated": "2026-12-21",
+ "count": 377,
  "entries": [
   {
    "name": "Roman Yampolskiy",
@@ -1000,7 +1000,7 @@
     "policy",
     "ex-lab"
    ],
-   "note": "Explained as the mean of a long-held 10–90% range. Restated in his own TIME essay, Oct 3, 2026: \"I believe there's about a 50% chance we all die because of the development of smarter-than-human AI systems\" (time.com/article/2026/10/03/...). Restated to the UK Commons Business, Innovation and Trade Committee, Oct 13, 2026 (Q8): \"a coin flip is roughly the right model to have\" (committees.parliament.uk/oralevidence/18133/html/). Also on frominside.ai (Sept 29): \"The chance of human extinction is about a coin flip, in my view, about a half.\"",
+   "note": "Explained as the mean of a long-held 10–90% range. Restated in his own TIME essay, Oct 3, 2026: \"I believe there's about a 50% chance we all die because of the development of smarter-than-human AI systems\" (time.com/article/2026/10/03/...). Restated to the UK Commons Business, Innovation and Trade Committee, Oct 13, 2026 (Q8): \"a coin flip is roughly the right model to have\" (committees.parliament.uk/oralevidence/18133/html/). Also on frominside.ai (Sept 29): \"The chance of human extinction is about a coin flip, in my view, about a half.\" Restated Dec 16, 2026, in a sworn declaration (State of Rhode Island v. OpenAI Foundation, Doc 4-2, ¶36): \"I think it's a coin flip whether or not we keep control.\" Also posted on LessWrong (\"My Statement for Rhode Island v. OpenAI\").",
    "id": 45
   },
   {
@@ -8302,6 +8302,51 @@
    ],
    "note": null,
    "id": 375
+  },
+  {
+   "name": "Tomas Pueyo",
+   "role": "Writer (Uncharted Territories newsletter)",
+   "org": null,
+   "stake": "independent",
+   "low": 11,
+   "high": 11,
+   "label": "~11%",
+   "scope": "AI takes over and neutralizes humans (killing or enslaving us all)",
+   "horizon": null,
+   "quote": "AI takes over and neutralizes humans. It might do that by killing or enslaving us all, because we don't know how to align their goals fully to ours … I think that the probability of this scenario is about 11%.",
+   "source_url": "https://unchartedterritories.tomaspueyo.com/p/live-by-the-singularity",
+   "source_type": "blog",
+   "date": "2026-12-15",
+   "verified": true,
+   "tags": [
+    "writer",
+    "movers-2026-12-21"
+   ],
+   "note": "\"Live by the Singularity\". Gives a separate ~3% for a scenario where AI ignores us and not all humans die; calls his scenario numbers \"extremely cavalier\".",
+   "id": 376
+  },
+  {
+   "name": "US adults (Economist/YouGov, December 2026, n≈1,600)",
+   "role": "The Economist / YouGov",
+   "org": null,
+   "stake": null,
+   "low": 12,
+   "high": 12,
+   "label": "12% say it will happen soon",
+   "scope": "share who say AI taking over the world is \"definitely going to happen and it'll happen soon\"",
+   "horizon": null,
+   "quote": "While 12% say AI's takeover is definitely going to happen and it'll happen soon, 28% feel AI taking over the world is \"theoretically possible, but not worth spending time on.\" Only 9% say it's a silly idea",
+   "source_url": "https://www.axios.com/2026/12/16/ai-taking-over-world-poll-regulation",
+   "source_type": "poll",
+   "date": "2026-12-16",
+   "verified": true,
+   "tags": [
+    "survey",
+    "poll",
+    "public"
+   ],
+   "note": "Reported by Axios. Same poll: 52% are \"seriously concerned\" about AI's threat to humanity and want regulation (63% of 65+, 46% of 18–29). A share of respondents, not a probability.",
+   "id": 377
   }
  ],
  "declined": [
